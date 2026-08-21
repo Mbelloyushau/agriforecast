@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriForecast | Commodities</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/commodities.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">
+        🌿 AgriForecast
+    </div>
+    <ul class="nav-links">
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+
+        <li>
+            <a href="commodities.html" class="active">
+                Commodities
+            </a>
+        </li>
+
+        <li>
+            <a href="forecast.html">Forecast</a>
+        </li>
+
+        <li>
+            <a href="about.html">About</a>
+        </li>
+
+        <li>
+            <a href="contact.html">Contact</a>
+        </li>
+
+    </ul>
+
+    <button class="login-btn">
+        Login
+    </button>
+
+</nav>
+
+
+<section class="commodity-page">
+
+    <div class="page-header">
+
+        <h1>
+            All Commodities
+        </h1>
+
+        <p>
+            Explore agricultural commodities and monitor current prices.
+        </p>
+
+    </div>
+
+    <div class="filter-bar">
+
+        <div class="search-box">
+            <i class="fa fa-search"></i>
+            <input type="text" placeholder="Search Commodity...">
+        </div>
+
+        <select>
+            <option>
+                All Categories
+            </option>
+            <option>
+                Cereals
+            </option>
+            <option>
+                Vegetables
+            </option>
+            <option>
+                Legumes
+            </option>
+        </select>
+    </div>
+    <div
+        class="commodity-grid"
+        id="commodityGrid">
+        <p class="loading">
+            Loading commodities...
+        </p>
+    </div>
+</section>
+<footer>
+    © 2026 AgriForecast
+</footer>
+
+<script src="js/config.js"></script>
+
+<script src="js/api.js"></script>
+
+<script src="js/commodities.js"></script>
+
+
+</body>
+
+</html>

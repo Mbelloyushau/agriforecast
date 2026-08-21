@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forecast</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"/>
+    <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="css/forecast.css">
+    <link rel="stylesheet" href="css/admin-forecast.css"> 
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+             🌿 AgriForecast
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="commodities.html">Commodity</a></li>
+            <li><a href="forecast.html">Forecast</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <button class="login-btn">
+            <i class="fa-solid fa-lock"></i>
+             Login
+        </button>
+
+    </nav>
+
+    <main class="main" style="margin-left: 0;">
+        <header>
+            <h1>Forecast Management</h1>
+            <buttontype="button" class="generate-btn" id="generateForecastBtn">Generate Forecast</button>
+        </header>
+
+        <section class="forecast-filter">
+            <div>
+                <label for="commoditySelect">Commodity</label>
+                <select id="commoditySelect">
+                    <option value="">Select Commodity</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="marketSelect">Market</label>
+                <select id="marketSelect">
+                    <option value="">
+                        Select Market</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="forecastPeriod">Forecast Period</label>
+                <select id="forecastPeriod">
+                    <option value="7">Next 7 Days</option>
+                    <option value="30">Next 30 Days</option>
+                    <option value="90">Next 90 Days</option>
+                </select>
+            </div>
+        </section>
+
+        <div id="forecastMessage" class="forecast-message"></div>
+
+        <section class="summary">
+            <div class="card">
+                <h3>Current Price</h3>
+                <h2 id="currentPrice">₦0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Average Price</h3>
+                <h2 id="averagePrice">₦0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Predicted Price</h3>
+                <h2 id="predictedPrice">₦0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Trend</h3>
+                <h2 id="forecastTrend">—</h2>
+            </div>
+        </section>
+
+        <section class="chart">
+            <h2>Forecast Chart</h2>
+            <canvas id="forecastChart"></canvas>
+        </section>
+
+        <section class="history">
+            <h2>Forecast History</h2>
+            <div id="historyMessage"></div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Commodity</th>
+                        <th>Market</th>
+                        <th>Prediction</th>
+                        <th>Date</th>
+                        <th>Trend</th>
+                    </tr>
+                </thead>
+                <tbody id="forecastHistory">
+                    <tr>
+                        <td colspan="5">Loading forecast history...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/config.js"></script>
+
+<script src="js/api.js"></script>
+<script src="js/commodity.js"></script>
+<script src="../js/admin-forecast.js"></script>
+</body>
+</html>
