@@ -1,0 +1,241 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Poppins,sans-serif;
+    background:#f6f8f4;
+    color:#222;
+
+}
+
+a{
+
+    text-decoration:none;
+}
+
+.navbar{
+
+    width:100%;
+    height:80px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 8%;
+
+    background:#fff;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    /* position: sticky;
+    top:0;
+    z-index:1000; */
+
+}
+
+.logo{
+
+    font-size:26px;
+    font-weight:700;
+    color:#176b3b;
+
+}
+
+.nav-links{
+
+    display:flex;
+    list-style:none;
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    color:#333;
+    font-weight:500;
+
+}
+
+.nav-links a:hover{
+
+    color:#176b3b;
+
+}
+
+.login-btn{
+
+    background:#176b3b;
+    color:#fff;
+
+    border:none;
+
+    padding:12px 28px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+.hero{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    padding:70px 8%;
+
+    gap:70px;
+
+}
+
+.badge{
+
+    display:inline-block;
+
+    background:#dff5e5;
+
+    color:#176b3b;
+
+    padding:10px 20px;
+
+    border-radius:30px;
+
+    margin-bottom:20px;
+
+}
+
+.hero h1{
+
+    font-size:55px;
+
+    line-height:1.2;
+
+}
+
+.hero h1 span{
+
+    color:#176b3b;
+
+}
+
+.hero p{
+
+    margin:25px 0;
+
+    line-height:1.8;
+
+    color:#666;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.green-btn{
+
+    background:#176b3b;
+
+    color:#fff;
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:8px;
+
+}
+
+.white-btn{
+
+    background:#fff;
+
+    border:1px solid #ddd;
+
+    padding:15px 35px;
+
+    border-radius:8px;
+
+}
+
+.hero-image{
+
+    position:relative;
+
+}
+
+.hero-image img{
+
+    width:100%;
+
+    border-radius:30px;
+
+}
+
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    padding:0 8%  80px;
+
+}
+
+.card{
+
+    background:#fff;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card i{
+
+    color:#176b3b;
+
+    font-size:35px;
+
+    margin-bottom:20px;
+
+}
+
+footer{
+
+    background:#176b3b;
+
+    color:#fff;
+
+    text-align:center;
+
+    padding:30px;
+
+}
